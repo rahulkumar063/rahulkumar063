@@ -1,93 +1,136 @@
 <div align="center">
 
-# Hi, I'm Rahul Kumar 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=210&section=header&text=Rahul%20Kumar&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20Engineering%20%7C%20Aspiring%20Software%20Developer&descAlignY=58&descSize=16" width="100%" />
 
-### B.Tech Computer Science Engineering Student | Aspiring Software Developer
+<a href="https://github.com/rahulkumar063">
+  <img src="https://img.shields.io/badge/GitHub-rahulkumar063-181717?style=for-the-badge&logo=github" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=rahulkumar063&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
 
-I enjoy learning new technologies, solving problems, and building practical projects with Python and web technologies.
+</div>
 
-[![GitHub followers](https://img.shields.io/github/followers/rahulkumar063?label=Followers&style=for-the-badge)](https://github.com/rahulkumar063)
-[![Profile views](https://komarev.com/ghpvc/?username=rahulkumar063&style=for-the-badge)](https://github.com/rahulkumar063)
+## 👋 About Me
+
+Hi! I'm **Rahul Kumar**, a final-year **B.Tech Computer Science Engineering** student at **Gaya College of Engineering**.
+
+I'm passionate about building useful software, exploring data and AI/ML, and strengthening my problem-solving skills. I enjoy turning ideas into practical projects and continuously learning modern development tools.
+
+- 🎓 Computer Science Engineering student
+- 💻 Interested in Python, software development, data analysis and web technologies
+- 🧠 Practising Data Structures & Algorithms and SQL
+- 🚀 Building academic and personal projects
+- 🎯 Aspiring to start my career as a software developer
+
+---
+
+## ⚡ Tech Stack
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=python,cpp,js,html,css" />
+
+### Frameworks, Libraries & Data
+<img src="https://skillicons.dev/icons?i=flask,fastapi,react,bootstrap,sklearn,pandas,numpy" />
+
+### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,render,linux" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 Featured Projects
 
-- 🎓 B.Tech student in Computer Science Engineering at Gaya College of Engineering.
-- 💻 Interested in software development, Python, data analysis, and web development.
-- 🌱 Currently improving my skills in Data Structures and Algorithms, Python, SQL, and full-stack development.
-- 🛠️ I like creating projects that solve practical problems.
-- 🎯 Goal: To grow as a software developer and contribute to useful projects.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 🧰 Skills & Technologies
+### 🧠 AI Career Intelligence
+Resume analysis and career insights using machine-learning techniques.
 
-**Programming languages**
+**Tech:** Python · Flask · Scikit-learn
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-**Web development**
+### 🎲 Multiplayer Ludo
+A browser-based multiplayer Ludo game with rooms and real-time gameplay.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+**Tech:** Python · Flask · Socket.IO
 
-**Tools & libraries**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+### 🌍 AI Travel Planner for Students
+Budget-conscious trip planning based on destination, duration and travel preferences.
 
-## 🚀 Projects
+**Tech:** Python · Streamlit · Gemini API
 
-Here are some projects I have worked on. Open the repositories to see their source code and details.
+</td>
+<td width="50%" valign="top">
 
-| Project | Description | Technologies |
-|---|---|---|
-| **AI Career Intelligence** | Resume analysis and career-related insights using machine learning. | Python, Flask, Scikit-learn |
-| **Multiplayer Ludo** | Online multiplayer Ludo game with rooms and real-time gameplay. | Python, Flask, Flask-SocketIO |
-| **AI Travel Planner for Students** | Student-focused trip planning based on destination, budget, and travel preferences. | Python, Streamlit, Gemini API |
-| **Mental Health Prediction** | Machine-learning project for exploring prediction from input data. | Python, Scikit-learn, FastAPI |
+### 📊 Mental Health Prediction
+A machine-learning academic project for exploring predictions from structured input data.
 
-> Add or update the project links above after publishing each project repository.
+**Tech:** Python · Scikit-learn · FastAPI
 
-## 📚 Currently Learning
+</td>
+</tr>
+</table>
 
-- Data Structures and Algorithms
-- Python and Data Analysis
-- SQL and Database Management
-- Machine Learning fundamentals
-- Frontend and backend development
+> Add repository links to these project titles once the corresponding repositories are published. Verify each project's current implementation before describing it as complete.
 
-## 📊 GitHub Stats
+---
+
+## 📈 GitHub Analytics
 
 <div align="center">
 
-![Rahul's GitHub stats](https://github-readme-stats.vercel.app/api?username=rahulkumar063&show_icons=true&hide_border=true&rank_icon=github)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rahulkumar063&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulkumar063&layout=compact&theme=tokyonight&hide_border=true" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahulkumar063&layout=compact&hide_border=true)
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=rahulkumar063&theme=tokyonight&hide_border=true" />
 
 </div>
 
-## 🤝 Connect With Me
+---
 
-- GitHub: [@rahulkumar063](https://github.com/rahulkumar063)
-- LinkedIn: Add your LinkedIn profile URL here
-- Email: Add your professional email address here
+## 🎯 Current Focus
+
+- Improving problem-solving with DSA
+- Practising Python, SQL and data analysis
+- Learning backend and frontend development
+- Exploring practical applications of machine learning
+- Building clean, well-documented projects
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/rahulkumar063">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/">
+  <img src="https://img.shields.io/badge/LinkedIn-Add%20your%20profile-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+</div>
+
+**Email:** Add your professional email address here  
+**LinkedIn:** Replace the link above with your personal LinkedIn profile URL.
 
 ---
 
 <div align="center">
 
-### Thanks for visiting my profile! ⭐
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F172A&height=100&section=footer" width="100%" />
 
-*Always learning. Always building.*
+**Thanks for visiting my profile!**  
+*Keep learning • Keep building • Keep growing*
 
 </div>
